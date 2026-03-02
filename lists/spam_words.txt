@@ -8,6 +8,7 @@
 click here
 buy now
 limited time
+offer
 act now
 free money
 guaranteed
@@ -25,6 +26,7 @@ deal
 checkout
 apply now
 sign up
+free trial
 
 # Account and verification scams
 verify account

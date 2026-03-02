@@ -4,7 +4,7 @@ Weights, thresholds, and feature parameters.
 """
 
 # Threshold for classifying a message as spam (0.0 to 1.0)
-SPAM_THRESHOLD = 0.5
+SPAM_THRESHOLD = 0.2
 
 # Feature weights (sum should not exceed 1.0 for interpretability)
 FEATURE_WEIGHTS = {
