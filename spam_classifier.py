@@ -258,4 +258,14 @@ def main():
 
 
 if __name__ == '__main__':
+    # Comment out the main() call to test your feature computations
     main()
+    #Uncomment this code to test the feature computation on a sample message:
+    # test_message = "Congratulations! You've won a free iPhone. Click here to claim your prize!!!"
+    # spam_words = load_spam_words('lists/spam_words.txt')
+    # features = compute_features(test_message, spam_words)
+    # print("Computed features for test message:")
+    # for feature_name, score in features.items():
+    #     print(f"{feature_name}: {score:.2f}")
+
+
