@@ -8,6 +8,7 @@ SPAM_THRESHOLD = 0.5
 
 # Feature weights (sum should not exceed 1.0 for interpretability)
 FEATURE_WEIGHTS = {
+   #TODO: You need to weight your features in this part of the code here.
    ## YOUR CODE HERE ##
    # e.g. 'spam_words': 0.4,
 }
