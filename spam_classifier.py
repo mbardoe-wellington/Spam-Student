@@ -45,7 +45,7 @@ def compute_features(message, spam_words):
 
     
     normalized = normalize_text(message)
-    # Create features that you will put into the formula. For example:
+    # TODO: Create features that you will put into the formula. For example:
     # Feature 1: Spam word hits
     # Count how many spam words are present in the message and normalize by total words
     # Feature 2: Punctuation analysis
